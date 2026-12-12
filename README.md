@@ -100,6 +100,4 @@ README.md
 
 Issues and pull requests are welcome, especially fixes for changed page layouts and better title and skill lists for other fields. Please don't include personal details such as resumes or contact info in issues.
 
-## License
 
-Add a license of your choice (for example MIT) before publishing.
